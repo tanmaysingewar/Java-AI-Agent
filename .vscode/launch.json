@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Java AI Agent",
+      "request": "launch",
+      "mainClass": "AgentCli",
+      // Resolve .env and playground/ from the project folder.
+      "cwd": "${workspaceFolder}",
+      // Scanner reads user input from this terminal.
+      "console": "integratedTerminal"
+    }
+  ]
+}

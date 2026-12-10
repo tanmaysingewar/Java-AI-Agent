@@ -1,0 +1,4 @@
+{
+    // Refresh the Java project when pom.xml changes.
+    "java.configuration.updateBuildConfiguration": "automatic"
+}

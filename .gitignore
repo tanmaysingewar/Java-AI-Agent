@@ -1,0 +1,6 @@
+# Keep the local OpenRouter key out of Git.
+/.env
+
+# Maven build output and generated VS Code modernization files.
+/target/
+/.github/modernize/
